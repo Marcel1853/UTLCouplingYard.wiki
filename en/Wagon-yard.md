@@ -6,7 +6,7 @@ A train that stops at a wagon yard
 - **picks up** the wagons waiting right ahead of it and couples them,
 - then carries on with its schedule. Wait conditions at this stop do not matter – the mod releases the train.
 
-**Modes:** *Leave and pick up wagons*, *Only leave wagons*, *Only pick up wagons*.
+**Modes:** *Leave and pick up wagons*, *Only leave wagons*, *Only pick up wagons*, *Have wagons attached from behind* (see [Shunting](Shunting)).
 
 **Pushed wagons:** a train that arrives with its wagons in front leaves them at the stop and backs off. It needs a
 locomotive facing backwards.
@@ -17,6 +17,9 @@ full") instead of driving there for nothing.
 
 **Coupling distance:** the train must stop right at the wagons. With the map setting *Wagon yard: move up to waiting
 wagons* it moves up to 40 tiles slowly until it touches them.
+
+**Settings in the UTL Manager:** tab "UTL Coupling Yard" shows the map settings of this mod (admins can change them)
+and an overview of wagon yards, shunting locomotives and jobs.
 
 **Train IDs and schedules:** every coupling is announced to UTL, so deliveries and schedules survive it. The train
 keeps its place in the schedule.

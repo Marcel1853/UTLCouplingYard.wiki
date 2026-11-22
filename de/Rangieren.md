@@ -12,6 +12,10 @@ Sobald dort Wagen abgestellt werden, fährt eine freie Rangierlok
    **Wende** die Richtung,
 4. kuppelt ab und fährt zurück in ihr **Rangierdepot**.
 
+**Ohne „an wartende Wagen heranfahren“** sucht die Lok einen Halt gegenüber den Wagen (bzw. dem wartenden Zug) – so
+gesetzt wie bei der Übergabe auf einem Gleis, damit sie direkt an ihnen hält – und kuppelt dort sofort. Nur wo es so
+einen Halt nicht gibt oder ein Signal dazwischen steht, fährt sie das letzte Stück selbst, zügig.
+
 Mehrere Wagenbahnhöfe dürfen gleich heißen (z. B. drei Gleise „Ladegleis“): Die Lok nimmt ein freies.
 
 **Rangierloks** sind normale Züge mit mindestens einer Lok je Richtung (z. B. 1 + 1 oder 2 + 2). Sie arbeiten nur bis
@@ -24,3 +28,19 @@ Brennstoff mitgeben oder eine Unterbrechung „Brennstoff niedrig“.
   sofort).
 - Die Rangierlok bringt sie auf ein freies **Entladegleis** (rangieren nach „Bereitstellung“, wenn leer).
 - Leer bringt sie sie zur **Bereitstellung**; der nächste Streckenzug holt sie an der **Abfahrt** ab und zieht sie weg.
+
+## Wagen je Fahrt und Wagenreihen
+
+- **Wagen je Rangierfahrt** (am Wagenbahnhof, an dem die Wagen warten): Die Lok nimmt nur so viele Wagen mit – die an
+  ihrem Ende – und holt den Rest bei den nächsten Fahrten.
+- **An stehende Wagen anhängen** (am Ziel): Wagen kommen auch dann, wenn dort schon Wagen stehen, und werden hinten
+  angekuppelt. Zusammen: eine Wagenreihe, die hinten gefüllt und vorn in Gruppen von N Wagen geleert wird – z. B. zum
+  Beladen direkt aus Wagen in Maschinen.
+
+Beides lässt sich in den Karteneinstellungen abschalten.
+
+## Wagen von hinten anstellen
+
+Betriebsart **Wagen von hinten anstellen lassen**: Ein Zug hält und wartet. Eine Rangierlok holt Wagen vom
+Wagenbahnhof aus **Wagen anstellen von:**, schiebt sie an das Ende des Zuges und kuppelt sie an. Der Zug fährt dann
+gezogen weiter – so nimmt auch ein Streckenzug mit Loks nur vorn Wagen mit. In den Karteneinstellungen abschaltbar.

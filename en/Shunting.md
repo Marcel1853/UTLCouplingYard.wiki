@@ -12,6 +12,10 @@ Whenever wagons are left there, a free shunting locomotive
    **turnaround** first,
 4. uncouples and returns to its **shunting depot**.
 
+**Without "move up to waiting wagons"** the locomotive looks for a train stop facing the wagons (or the waiting
+train) – placed like a handover on one track, so that it stops right at them – and couples there at once. Only where
+there is no such stop, or a signal stands in between, it drives the last part itself at normal speed.
+
 Several wagon yards may share a name (e.g. three tracks called "Loading track"): the locomotive takes a free one.
 
 **Shunting locomotives** are normal trains with at least one locomotive facing each way (e.g. 1 + 1 or 2 + 2). They
@@ -24,3 +28,20 @@ give them plenty of fuel or a "fuel low" interrupt.
 - Shunting locomotive brings them to a free **Unloading track** (shunt to "Provision", when empty).
 - When empty, it brings them to **Provision**; the next mainline train picks them up at **Departure** and pulls them
   away.
+
+## Wagons per trip and queues
+
+- **Wagons per shunting trip** (at the wagon yard where the wagons wait): the locomotive takes only that many wagons –
+  the ones at its end – and fetches the rest on the next trips.
+- **Add to standing wagons** (at the target): wagons are brought even if wagons already stand there, and coupled to
+  their end. Together: a queue that is filled at the back and emptied N wagons at a time at the front – e.g. for
+  loading directly from wagons into machines.
+
+Both can be switched off in the map settings.
+
+## Attaching wagons from behind
+
+Mode **Have wagons attached from behind**: a train stops and waits. A shunting locomotive fetches wagons from the
+wagon yard named in **Attach wagons from:**, pushes them up to the rear of the train and couples them. The train then
+leaves pulling them – a mainline train with locomotives at the front only can take wagons this way. Can be switched
+off in the map settings.

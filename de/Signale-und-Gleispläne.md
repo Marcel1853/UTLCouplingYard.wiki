@@ -12,6 +12,10 @@
 
 ## Übergabebahnhof (aus dem Szenario „Großnetz“)
 
-Streckenzüge fahren immer gezogen. Am Übergabebahnhof stellt der Zug seine Wagen auf dem Ankunftsgleis ab, setzt über
-die Lokwende um und holt die bereitgestellten Wagen vom Abholgleis. Eine Rangierlok bringt die Wagen zwischen
-Übergabebahnhof und Ladegleisen hin und her.
+Streckenzüge fahren immer gezogen und brauchen nur eine Lok vorn. Am Übergabebahnhof stellt der Zug seine Wagen an
+der **Ankunft** ab (*Nur Wagen abstellen*), fährt vor zur **Abfahrt** (*Wagen von hinten anstellen lassen*) und
+wartet. Die Rangierlok stellt ihm die bereitgestellten Wagen von hinten an, dann fährt er gezogen weiter.
+
+Signale im Ankunftsgleis: ein Block für die Anfahrt der Rangierlok, einer für die abgestellten Wagen, einer für den
+wartenden Zug – so hält die Rangierlok immer in einem freien Block 16 Kacheln vor den Wagen bzw. dem Zug und schiebt
+von dort heran.

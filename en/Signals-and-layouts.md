@@ -12,6 +12,10 @@
 
 ## Transfer yard (from the large network scenario)
 
-Mainline trains are always pulled. At the transfer yard the train leaves its wagons on the arrival track, runs
-around via the locomotive turnaround and takes the wagons provided from the departure track. A shunting locomotive
-moves the wagons between the transfer yard and the loading tracks.
+Mainline trains are always pulled and need only one locomotive at the front. At the transfer yard the train leaves
+its wagons at **Arrival** (*Only leave wagons*), moves up to **Departure** (*Have wagons attached from behind*) and
+waits there. The shunting locomotive attaches the wagons provided to its rear, then the train leaves pulling them.
+
+Signals on the arrival track: one block for the shunting locomotive's approach, one for the left wagons, one for the
+waiting train – so the locomotive always stops in a free block 16 tiles before the wagons or the train and moves up
+from there.
